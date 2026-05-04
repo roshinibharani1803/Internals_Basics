@@ -1,0 +1,20 @@
+{
+    "experiment_name": "optiscan-diagnosis-time-min",
+    "models": [
+        {
+            "name": "LinearRegression",
+            "mae": 3.1997370262807063,
+            "rmse": 4.261226159116084,
+            "r2": 0.5679736935477643
+        },
+        {
+            "name": "Ridge",
+            "mae": 3.124345296556218,
+            "rmse": 3.7442317528400917,
+            "r2": 0.6664457587164969
+        }
+    ],
+    "best_model": "Ridge",
+    "best_metric_name": "rmse",
+    "best_metric_value": 3.7442317528400917
+}

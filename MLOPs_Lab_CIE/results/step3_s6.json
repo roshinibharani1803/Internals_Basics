@@ -1,0 +1,7 @@
+{
+    "registered_model_name": "optiscan-diagnosis-time-min-predictor",
+    "version": 1,
+    "run_id": "f7214a70232c4d3eabfd745dc68adf5d",
+    "source_metric": "rmse",
+    "source_metric_value": 3.7442317528400917
+}
